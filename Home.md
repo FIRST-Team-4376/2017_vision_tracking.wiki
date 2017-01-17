@@ -4,7 +4,7 @@ http://www.pyimagesearch.com/2015/06/15/install-opencv-3-0-and-python-2-7-on-osx
 ##OpenCV Python tutorial
 https://pythonprogramming.net/loading-images-python-opencv-tutorial/
 
-##Some object detection algorithms
+##Some object detection algorithms built into OpenCV
 http://docs.opencv.org/3.0-beta/modules/features2d/doc/feature_detection_and_description.html
 
 ##General Links
