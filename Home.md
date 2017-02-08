@@ -1,6 +1,9 @@
 ##Installing OpenCV on mac (python)
 http://www.pyimagesearch.com/2015/06/15/install-opencv-3-0-and-python-2-7-on-osx/
 
+##Installing OpenCV on raspberry pi
+http://www.pyimagesearch.com/2016/04/18/install-guide-raspberry-pi-3-raspbian-jessie-opencv-3/
+
 ##OpenCV Python tutorial
 https://pythonprogramming.net/loading-images-python-opencv-tutorial/
 
