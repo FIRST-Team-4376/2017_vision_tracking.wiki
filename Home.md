@@ -1,3 +1,6 @@
+## Setting camera exposure on raspberry pi
+https://www.chiefdelphi.com/forums/showthread.php?t=143476
+
 ##Installing OpenCV on mac (python)
 http://www.pyimagesearch.com/2015/06/15/install-opencv-3-0-and-python-2-7-on-osx/
 
